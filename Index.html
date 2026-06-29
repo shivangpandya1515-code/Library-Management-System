@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(223, 223, 223);
+        }
+        button{
+            padding: 20px 20px;
+            font-family: verdana;
+            font-size: 24px;
+            color: black;
+            background-color: rgb(255, 255, 255);
+            border: 2px solid black;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        button:hover{
+            border-radius: 10px;
+            color:  rgb(212, 212, 212);
+            background-color: rgb(22, 22, 22);
+            transform: scale(1.1);
+        }
+        table{
+            width: 50vw;
+            margin: auto;
+            display: none;
+            flex-direction: column;
+            gap: 15px;
+
+        }
+        thead,tbody{ 
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+
+        }
+        tr{
+            display: flex;
+            gap: 15px;
+        }
+        td,th{
+            
+            flex-grow: 1;
+            border: 2px solid rgb(0, 0, 0);
+        }
+        table,tr,td,th{
+            color: rgb(0, 0, 0);
+            font-family: calibri;
+            font-size: 23px;
+        }
+        section{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+        
+        .show{
+            display: flex;
+        } 
+
+        h1 {
+            text-align: center;
+            font-family:verdana;
+            font-size: 50px;
+            width: 900px;
+            margin-left: 300px;
+            cursor: pointer;
+        }
+
+        h1:hover{
+            transform: scale(1.1);
+            transition: all 0.3s;
+            border-bottom: 10px double black;
+        }
+    </style>
+
+    <h1>Library Management System</h1> 
+
+</head>
+<body>
+    <section>
+        <button class="display">Display All Books</button>
+        <button class="add">Add Book</button>
+        <button class="issue">Issue Book</button>
+        <button class="return">Return Book</button>
+        <button class="delete">Delete Book</button>
+        <button class="status">Book Availability Status</button>
+    </section>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Book Name</th>
+                <th>Author</th>
+                <th>Category</th>
+                <th>Quantity</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+
+        </tbody>
+    </table>
+    <script src="Index.js"></script>
+</body>
+</html>
